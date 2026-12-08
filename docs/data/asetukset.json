@@ -131,6 +131,15 @@
    "joukkue": true
   },
   {
+   "tiedosto": "joukkue-salibandy-29002.ics",
+   "nimi": "PöU – U11 pojat LR sininen (kevät)",
+   "suodatin": {
+    "joukkue": "salibandy-29002"
+   },
+   "seura": "pou",
+   "joukkue": true
+  },
+  {
    "tiedosto": "joukkue-salibandy-29507.ics",
    "nimi": "PöU – U16-17 tytöt LR",
    "suodatin": {

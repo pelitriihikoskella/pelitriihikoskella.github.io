@@ -1,5 +1,5 @@
 {
- "paivitetty": "2026-12-06T22:17:30+00:00",
+ "paivitetty": "2026-12-08T04:05:43+00:00",
  "lahteet_haettu": [
   "salibandy",
   "spl"
@@ -540,6 +540,67 @@
    "lahde": "spl",
    "seurat": [
     "poka"
+   ],
+   "kesto": 90
+  },
+  {
+   "id": "salibandy-971882",
+   "laji": "Salibandy",
+   "paikka": "Kisariihi",
+   "paikka_tarkenne": "Kisariihi Pöytyä",
+   "pvm": "2027-01-30",
+   "klo": "10:30",
+   "sarja": "U11 pojat LR sininen (kevät)",
+   "koti": "PöU",
+   "vieras": "SBS Littoinen",
+   "koti_id": "salibandy-29002",
+   "vieras_id": "salibandy-30247",
+   "koti_seura": "PÖYTYÄN URHEILIJAT",
+   "vieras_seura": "SBS LITTOINEN",
+   "linkki": "https://tulospalvelu.salibandy.fi/match/971882",
+   "lahde": "salibandy",
+   "seurat": [
+    "pou"
+   ],
+   "kesto": 90
+  },
+  {
+   "id": "salibandy-971883",
+   "laji": "Salibandy",
+   "paikka": "Kisariihi",
+   "paikka_tarkenne": "Kisariihi Pöytyä",
+   "pvm": "2027-01-30",
+   "klo": "11:15",
+   "sarja": "U11 pojat LR sininen (kevät)",
+   "koti": "SBS Wirmo musta",
+   "vieras": "SBS Littoinen",
+   "koti_id": "salibandy-28236",
+   "vieras_id": "salibandy-30247",
+   "koti_seura": "SBS WIRMO",
+   "vieras_seura": "SBS LITTOINEN",
+   "linkki": "https://tulospalvelu.salibandy.fi/match/971883",
+   "lahde": "salibandy",
+   "seurat": [],
+   "kesto": 90
+  },
+  {
+   "id": "salibandy-971884",
+   "laji": "Salibandy",
+   "paikka": "Kisariihi",
+   "paikka_tarkenne": "Kisariihi Pöytyä",
+   "pvm": "2027-01-30",
+   "klo": "12:00",
+   "sarja": "U11 pojat LR sininen (kevät)",
+   "koti": "SBS Wirmo musta",
+   "vieras": "PöU",
+   "koti_id": "salibandy-28236",
+   "vieras_id": "salibandy-29002",
+   "koti_seura": "SBS WIRMO",
+   "vieras_seura": "PÖYTYÄN URHEILIJAT",
+   "linkki": "https://tulospalvelu.salibandy.fi/match/971884",
+   "lahde": "salibandy",
+   "seurat": [
+    "pou"
    ],
    "kesto": 90
   },
