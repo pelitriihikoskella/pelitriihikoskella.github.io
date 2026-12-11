@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pelit Riihikoskella//FI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PöU – U12 tytöt LR (kevät)
+X-WR-TIMEZONE:Europe/Helsinki
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Helsinki
+X-LIC-LOCATION:Europe/Helsinki
+BEGIN:STANDARD
+DTSTART:19701025T040000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZNAME:EET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZNAME:EEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:salibandy-972097@riihikoski-pelit
+DTSTAMP:20261211T073045Z
+DTSTART;TZID=Europe/Helsinki:20270403T103000
+DTEND;TZID=Europe/Helsinki:20270403T120000
+SUMMARY:U12 tytöt LR (kevät): PöU - Airisto SB
+LOCATION:Kisariihi Pöytyä\, Riihikoski
+DESCRIPTION:Salibandy - U12 tytöt LR (kevät)\nhttps://tulospalvelu.saliba
+ ndy.fi/match/972097
+CATEGORIES:Salibandy
+URL:https://tulospalvelu.salibandy.fi/match/972097
+END:VEVENT
+BEGIN:VEVENT
+UID:salibandy-972099@riihikoski-pelit
+DTSTAMP:20261211T073045Z
+DTSTART;TZID=Europe/Helsinki:20270403T115000
+DTEND;TZID=Europe/Helsinki:20270403T132000
+SUMMARY:U12 tytöt LR (kevät): Nystars - PöU
+LOCATION:Kisariihi Pöytyä\, Riihikoski
+DESCRIPTION:Salibandy - U12 tytöt LR (kevät)\nhttps://tulospalvelu.saliba
+ ndy.fi/match/972099
+CATEGORIES:Salibandy
+URL:https://tulospalvelu.salibandy.fi/match/972099
+END:VEVENT
+BEGIN:VEVENT
+UID:salibandy-972102@riihikoski-pelit
+DTSTAMP:20261211T073045Z
+DTSTART;TZID=Europe/Helsinki:20270403T135000
+DTEND;TZID=Europe/Helsinki:20270403T152000
+SUMMARY:U12 tytöt LR (kevät): PöU - SBS Wirmo Keltainen
+LOCATION:Kisariihi Pöytyä\, Riihikoski
+DESCRIPTION:Salibandy - U12 tytöt LR (kevät)\nhttps://tulospalvelu.saliba
+ ndy.fi/match/972102
+CATEGORIES:Salibandy
+URL:https://tulospalvelu.salibandy.fi/match/972102
+END:VEVENT
+END:VCALENDAR
