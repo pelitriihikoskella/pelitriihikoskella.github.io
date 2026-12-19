@@ -1,32 +1,11 @@
 {
- "paivitetty": "2026-12-18T19:35:11+00:00",
+ "paivitetty": "2026-12-19T19:01:42+00:00",
  "lahteet_haettu": [
   "salibandy",
   "spl"
  ],
  "huomiot": [],
  "ottelut": [
-  {
-   "id": "salibandy-940004",
-   "laji": "Salibandy",
-   "paikka": "Kisariihi",
-   "paikka_tarkenne": "Kisariihi Pöytyä",
-   "pvm": "2026-12-18",
-   "klo": "19:30",
-   "sarja": "M3DIV LR",
-   "koti": "PöU",
-   "vieras": "KBV",
-   "koti_id": "salibandy-2837",
-   "vieras_id": "salibandy-29390",
-   "koti_seura": "PÖYTYÄN URHEILIJAT",
-   "vieras_seura": "KIRJALA BOLLVIRTUOSER",
-   "linkki": "https://tulospalvelu.salibandy.fi/match/940004",
-   "lahde": "salibandy",
-   "seurat": [
-    "pou"
-   ],
-   "kesto": 90
-  },
   {
    "id": "salibandy-933990",
    "laji": "Salibandy",
