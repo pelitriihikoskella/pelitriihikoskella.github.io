@@ -1,91 +1,11 @@
 {
- "paivitetty": "2026-12-19T19:01:42+00:00",
+ "paivitetty": "2026-12-20T19:09:00+00:00",
  "lahteet_haettu": [
   "salibandy",
   "spl"
  ],
  "huomiot": [],
  "ottelut": [
-  {
-   "id": "salibandy-933990",
-   "laji": "Salibandy",
-   "paikka": "Kisariihi",
-   "paikka_tarkenne": "Kisariihi Pöytyä",
-   "pvm": "2026-12-19",
-   "klo": "11:40",
-   "sarja": "Naisten Suomisarja, lohko A",
-   "koti": "HIFK",
-   "vieras": "PöU",
-   "koti_id": "salibandy-7408",
-   "vieras_id": "salibandy-2863",
-   "koti_seura": "IFK INNEBANDY, HELSINGFORS",
-   "vieras_seura": "PÖYTYÄN URHEILIJAT",
-   "linkki": "https://tulospalvelu.salibandy.fi/match/933990",
-   "lahde": "salibandy",
-   "seurat": [
-    "pou"
-   ],
-   "kesto": 90
-  },
-  {
-   "id": "salibandy-933987",
-   "laji": "Salibandy",
-   "paikka": "Kisariihi",
-   "paikka_tarkenne": "Kisariihi Pöytyä",
-   "pvm": "2026-12-19",
-   "klo": "14:00",
-   "sarja": "Naisten Suomisarja, lohko A",
-   "koti": "PöU",
-   "vieras": "SBSV",
-   "koti_id": "salibandy-2863",
-   "vieras_id": "salibandy-6324",
-   "koti_seura": "PÖYTYÄN URHEILIJAT",
-   "vieras_seura": "SALIBANDYSEURA VANTAGE",
-   "linkki": "https://tulospalvelu.salibandy.fi/match/933987",
-   "lahde": "salibandy",
-   "seurat": [
-    "pou"
-   ],
-   "kesto": 90
-  },
-  {
-   "id": "salibandy-933988",
-   "laji": "Salibandy",
-   "paikka": "Kisariihi",
-   "paikka_tarkenne": "Kisariihi Pöytyä",
-   "pvm": "2026-12-19",
-   "klo": "15:20",
-   "sarja": "Naisten Suomisarja, lohko A",
-   "koti": "AFC Campus",
-   "vieras": "HIFK",
-   "koti_id": "salibandy-2823",
-   "vieras_id": "salibandy-7408",
-   "koti_seura": "ACADEMIC FLOORBALL CLUB CAMPUS",
-   "vieras_seura": "IFK INNEBANDY, HELSINGFORS",
-   "linkki": "https://tulospalvelu.salibandy.fi/match/933988",
-   "lahde": "salibandy",
-   "seurat": [],
-   "kesto": 90
-  },
-  {
-   "id": "salibandy-933989",
-   "laji": "Salibandy",
-   "paikka": "Kisariihi",
-   "paikka_tarkenne": "Kisariihi Pöytyä",
-   "pvm": "2026-12-19",
-   "klo": "17:40",
-   "sarja": "Naisten Suomisarja, lohko A",
-   "koti": "SBSV",
-   "vieras": "AFC Campus",
-   "koti_id": "salibandy-6324",
-   "vieras_id": "salibandy-2823",
-   "koti_seura": "SALIBANDYSEURA VANTAGE",
-   "vieras_seura": "ACADEMIC FLOORBALL CLUB CAMPUS",
-   "linkki": "https://tulospalvelu.salibandy.fi/match/933989",
-   "lahde": "salibandy",
-   "seurat": [],
-   "kesto": 90
-  },
   {
    "id": "salibandy-946312",
    "laji": "Salibandy",
