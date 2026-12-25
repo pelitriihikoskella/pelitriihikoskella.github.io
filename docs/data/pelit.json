@@ -1,10 +1,11 @@
 {
- "paivitetty": "2026-12-24T20:30:32+00:00",
+ "paivitetty": "2026-12-25T20:27:28+00:00",
  "lahteet_haettu": [
-  "salibandy",
   "spl"
  ],
- "huomiot": [],
+ "huomiot": [
+  "Salibandy / Kisariihi: haku epaonnistui (<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>)"
+ ],
  "ottelut": [
   {
    "id": "salibandy-946312",
